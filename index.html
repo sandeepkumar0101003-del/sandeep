@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design System - Value Research Advisor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="ambient ambient-left" aria-hidden="true"></div>
+      <div class="ambient ambient-right" aria-hidden="true"></div>
+
+      <main class="page">
+        <header class="hero">
+          <h1>Design System - Value Research Advisor</h1>
+        </header>
+
+        <div class="tabs-wrap">
+          <div class="tabs" role="tablist" aria-label="Design system sections">
+            <button
+              class="tab-button is-active"
+              id="tab-brand"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-brand"
+              data-tab="brand"
+            >
+              Brand
+            </button>
+            <button
+              class="tab-button"
+              id="tab-components"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-components"
+              data-tab="components"
+              tabindex="-1"
+            >
+              Components
+            </button>
+            <button
+              class="tab-button"
+              id="tab-typography"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-typography"
+              data-tab="typography"
+              tabindex="-1"
+            >
+              Typography
+            </button>
+            <button
+              class="tab-button"
+              id="tab-grid"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-grid"
+              data-tab="grid"
+              tabindex="-1"
+            >
+              Grids &amp; Space
+            </button>
+            <button
+              class="tab-button"
+              id="tab-colours"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-colours"
+              data-tab="colours"
+              tabindex="-1"
+            >
+              Colours
+            </button>
+            <button
+              class="tab-button"
+              id="tab-icons"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-icons"
+              data-tab="icons"
+              tabindex="-1"
+            >
+              Icons
+            </button>
+            <button
+              class="tab-button"
+              id="tab-writing"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-writing"
+              data-tab="writing"
+              tabindex="-1"
+            >
+              Writing
+            </button>
+          </div>
+        </div>
+
+        <section
+          class="tab-panel is-active"
+          id="panel-brand"
+          role="tabpanel"
+          aria-labelledby="tab-brand"
+          data-panel="brand"
+        >
+          <div class="section-heading">
+            <h2>Brand</h2>
+          </div>
+
+          <p class="lede">
+            Advisor App is a research-powered investment platform built on the
+            trusted foundation of Value Research. It translates deep, independent
+            research into clear, actionable guidance helping investors plan,
+            invest, track, and grow their wealth with confidence through a calm,
+            intuitive, and long-term focused product experience.
+          </p>
+
+          <div class="section-divider" aria-hidden="true"></div>
+
+          <div class="content-block">
+            <h3>1. Brand Positioning</h3>
+            <div class="stack">
+              <article class="info-card">
+                <p><span>From:</span> Research-heavy, editorial</p>
+                <p><span>To:</span> Research-powered, product-led</p>
+              </article>
+
+              <article class="info-card emphasis-card">
+                <p>
+                  <strong>Value Research</strong> =
+                  <em>The brain</em>
+                </p>
+                <p>
+                  <strong>Advisor App</strong> =
+                  <em>The actionable guide in your pocket</em>
+                </p>
+                <p class="feel-label">Design should feel:</p>
+                <ul class="feel-list">
+                  <li>Actionable, not academic</li>
+                  <li>Modern, but never flashy</li>
+                </ul>
+              </article>
+
+              <article class="info-card logo-story-card">
+                <img
+                  class="logo-story-image"
+                  src="VR .png"
+                  alt="Value Research Fund Advisor logo"
+                />
+                <div class="logo-story-divider" aria-hidden="true"></div>
+                <p class="logo-story-copy">
+                  Even though Advisor's overall theme revolves around neutrals,
+                  the Fund &amp; Stock Advisor logo has been retained in select
+                  places to preserve brand continuity. The design reflects a
+                  unified brand identity that communicates trust, expertise, and
+                  clarity. A new look built on the same values.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="content-block brand-family-block">
+            <h3>2. Brand Family</h3>
+            <article class="info-card brand-family-card">
+              <p class="brand-family-title">Value Research brand family</p>
+
+              <div class="brand-family-grid">
+                <article class="brand-family-item">
+                  <p class="brand-family-label">Value Research</p>
+                  <div class="brand-logo-surface">
+                    <div class="brand-logo wordmark-logo">
+                      <span class="brand-mark brand-mark-blue"></span>
+                      <span class="wordmark-text wordmark-blue">
+                        <span>Value</span>
+                        <span>Research</span>
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="brand-family-item">
+                  <p class="brand-family-label">Fund Advisor</p>
+                  <div class="brand-logo-surface">
+                    <img
+                      class="brand-family-image"
+                      src="VR .png"
+                      alt="Value Research Fund Advisor logo"
+                    />
+                  </div>
+                </article>
+
+                <article class="brand-family-item">
+                  <p class="brand-family-label">Stock Advisor</p>
+                  <div class="brand-logo-surface">
+                    <div class="brand-logo family-logo">
+                      <span class="brand-mark brand-mark-red"></span>
+                      <span class="family-logo-text">
+                        <span class="family-logo-top">Value Research</span>
+                        <span class="family-logo-bottom family-logo-bottom-red">
+                          Stock Advisor
+                        </span>
+                      </span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="brand-family-item">
+                  <p class="brand-family-label">Advisor</p>
+                  <div class="brand-logo-surface">
+                    <div class="brand-logo family-logo advisor-logo">
+                      <span class="brand-mark brand-mark-dark"></span>
+                      <span class="family-logo-text">
+                        <span class="family-logo-top family-logo-top-small">
+                          Value Research
+                        </span>
+                        <span class="family-logo-bottom family-logo-bottom-dark">
+                          Advisor
+                        </span>
+                      </span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </article>
+          </div>
+
+          <div class="content-block mode-block">
+            <h3>3. Light &amp; dark modes</h3>
+
+            <article class="info-card mode-card">
+              <div class="mode-heading">
+                <span class="mode-icon mode-icon-sun" aria-hidden="true"></span>
+                <span>Light Mode</span>
+              </div>
+
+              <div class="mode-grid">
+                <article class="mode-item">
+                  <p class="mode-item-label">Value Research</p>
+                  <div class="mode-logo">
+                    <span class="brand-mark brand-mark-blue"></span>
+                    <span class="wordmark-text wordmark-blue">
+                      <span>Value</span>
+                      <span>Research</span>
+                    </span>
+                  </div>
+                </article>
+
+                <article class="mode-item">
+                  <p class="mode-item-label">Fund Advisor</p>
+                  <img
+                    class="mode-logo-image"
+                    src="VR .png"
+                    alt="Value Research Fund Advisor logo in light mode"
+                  />
+                </article>
+
+                <article class="mode-item">
+                  <p class="mode-item-label">Fund Advisor</p>
+                  <img
+                    class="mode-logo-image"
+                    src="VR .png"
+                    alt="Value Research Fund Advisor logo in light mode"
+                  />
+                </article>
+
+                <article class="mode-item">
+                  <p class="mode-item-label">Advisor</p>
+                  <div class="mode-logo family-logo">
+                    <span class="brand-mark brand-mark-dark"></span>
+                    <span class="family-logo-text">
+                      <span class="family-logo-top family-logo-top-small">
+                        Value Research
+                      </span>
+                      <span class="family-logo-bottom family-logo-bottom-dark">
+                        Advisor
+                      </span>
+                    </span>
+                  </div>
+                </article>
+              </div>
+            </article>
+
+            <article class="info-card mode-card mode-card-dark">
+              <div class="mode-heading">
+                <span class="mode-icon mode-icon-moon" aria-hidden="true"></span>
+                <span>Dark Mode</span>
+              </div>
+
+              <div class="mode-grid">
+                <article class="mode-item">
+                  <p class="mode-item-label">Value Research</p>
+                  <div class="mode-logo">
+                    <span class="brand-mark brand-mark-light"></span>
+                    <span class="wordmark-text wordmark-light">
+                      <span>Value</span>
+                      <span>Research</span>
+                    </span>
+                  </div>
+                </article>
+
+                <article class="mode-item">
+                  <p class="mode-item-label">Fund Advisor</p>
+                  <div class="mode-logo family-logo">
+                    <span class="brand-mark brand-mark-purple-light"></span>
+                    <span class="family-logo-text">
+                      <span class="family-logo-top family-logo-top-light">
+                        Value Research
+                      </span>
+                      <span class="family-logo-bottom family-logo-bottom-purple">
+                        Fund Advisor
+                      </span>
+                    </span>
+                  </div>
+                </article>
+
+                <article class="mode-item">
+                  <p class="mode-item-label">Stock Advisor</p>
+                  <div class="mode-logo family-logo">
+                    <span class="brand-mark brand-mark-red-light"></span>
+                    <span class="family-logo-text">
+                      <span class="family-logo-top family-logo-top-light">
+                        Value Research
+                      </span>
+                      <span class="family-logo-bottom family-logo-bottom-red">
+                        Stock Advisor
+                      </span>
+                    </span>
+                  </div>
+                </article>
+
+                <article class="mode-item">
+                  <p class="mode-item-label">Advisor</p>
+                  <div class="mode-logo family-logo">
+                    <span class="brand-mark brand-mark-light"></span>
+                    <span class="family-logo-text">
+                      <span class="family-logo-top family-logo-top-light family-logo-top-small">
+                        Value Research
+                      </span>
+                      <span class="family-logo-bottom family-logo-bottom-light">
+                        Advisor
+                      </span>
+                    </span>
+                  </div>
+                </article>
+              </div>
+            </article>
+          </div>
+
+          <div class="content-block brand-voice-block">
+            <h3>4. Brand voice</h3>
+
+            <div class="brand-voice-stack">
+              <article class="info-card brand-voice-card">
+                <h4>Authoritative, not arrogant</h4>
+                <p class="brand-voice-copy">
+                  We speak with the confidence of a seasoned advisor - clear,
+                  direct, evidence-backed. We never talk down to our users or
+                  oversimplify.
+                </p>
+
+                <div class="brand-voice-example">
+                  <span class="brand-voice-tag">Example</span>
+                  <p class="brand-voice-quote">
+                    "Your portfolio has a 72% equity allocation, slightly above
+                    the recommended range for your risk profile. Here's what
+                    that means for you."
+                  </p>
+                </div>
+              </article>
+
+              <article class="info-card brand-voice-card">
+                <h4>Clear, Not Simplistic</h4>
+                <p class="brand-voice-copy">
+                  We distill complex financial data into human language without
+                  dumbing it down. Jargon is explained, not avoided.
+                </p>
+
+                <div class="brand-voice-example">
+                  <span class="brand-voice-tag">Example</span>
+                  <p class="brand-voice-quote">
+                    "P/E ratio of 28x means you're paying &#8377;28 for every
+                    &#8377;1 of earnings &mdash; higher than the sector average
+                    of 21x."
+                  </p>
+                </div>
+              </article>
+
+              <article class="info-card brand-voice-card">
+                <h4>Warm, Not Casual</h4>
+                <p class="brand-voice-copy">
+                  We treat users as intelligent adults navigating complex
+                  decisions. We're supportive and approachable, never overly
+                  formal or robotic.
+                </p>
+
+                <div class="brand-voice-example">
+                  <span class="brand-voice-tag">Example</span>
+                  <p class="brand-voice-quote">
+                    "Markets have been volatile this week. Let's look at what's
+                    changed in your portfolio and whether any action makes
+                    sense."
+                  </p>
+                </div>
+              </article>
+
+              <article class="info-card brand-voice-card">
+                <h4>Objective, Not Alarmist</h4>
+                <p class="brand-voice-copy">
+                  We present data and context, not fear. We don't sensationalize
+                  market events. We help users stay calm and focused on their
+                  goals.
+                </p>
+
+                <div class="brand-voice-example">
+                  <span class="brand-voice-tag">Example</span>
+                  <p class="brand-voice-quote">
+                    "This fund underperformed its benchmark last quarter, but
+                    its 5-year track record remains strong relative to peers."
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <article class="info-card tone-spectrum-card">
+              <h4 class="tone-spectrum-title">Tone spectrum</h4>
+
+              <div class="tone-spectrum-grid">
+                <div class="tone-spectrum-column tone-spectrum-column-left">
+                  <p class="tone-spectrum-label tone-spectrum-label-avoid">
+                    Avoid
+                  </p>
+                  <ul class="tone-spectrum-list tone-spectrum-list-avoid">
+                    <li>Jargon-heavy</li>
+                    <li>Alarmist</li>
+                    <li>Condescending</li>
+                    <li>Overly casual</li>
+                    <li>Vague</li>
+                  </ul>
+                </div>
+
+                <div class="tone-spectrum-column tone-spectrum-column-center">
+                  <p class="tone-spectrum-label tone-spectrum-label-voice">
+                    Advisor voice
+                  </p>
+                  <ul class="tone-spectrum-list tone-spectrum-list-voice">
+                    <li>Clear &amp; precise</li>
+                    <li>Calm &amp; measured</li>
+                    <li>Respectful</li>
+                    <li>Approachable</li>
+                    <li>Evidence-based</li>
+                  </ul>
+                </div>
+
+                <div class="tone-spectrum-column tone-spectrum-column-right">
+                  <p class="tone-spectrum-label tone-spectrum-label-avoid">
+                    Avoid
+                  </p>
+                  <ul class="tone-spectrum-list tone-spectrum-list-avoid">
+                    <li>Over-simplified</li>
+                    <li>Sycophantic</li>
+                    <li>Robotic</li>
+                    <li>Sales-y</li>
+                    <li>Hedging</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="tone-spectrum-bar" aria-hidden="true"></div>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="tab-panel"
+          id="panel-components"
+          role="tabpanel"
+          aria-labelledby="tab-components"
+          data-panel="components"
+          hidden
+        >
+          <div class="section-heading">
+            <h2>Components</h2>
+            <p>Practical building blocks designed for clear decision-making.</p>
+          </div>
+
+          <div class="component-grid">
+            <article class="component-card">
+              <div class="pill">Primary CTA</div>
+              <h3>Take action with confidence</h3>
+              <button class="primary-action" type="button">Start SIP</button>
+            </article>
+            <article class="component-card">
+              <div class="pill">Insight Card</div>
+              <h3>Fund outlook remains resilient</h3>
+              <p>Concise research summaries surface signal before detail.</p>
+            </article>
+            <article class="component-card">
+              <div class="pill">Status</div>
+              <div class="status-row">
+                <span class="status-dot"></span>
+                On track for long-term goals
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="tab-panel"
+          id="panel-typography"
+          role="tabpanel"
+          aria-labelledby="tab-typography"
+          data-panel="typography"
+          hidden
+        >
+          <div class="section-heading">
+            <h2>Typography</h2>
+            <p>
+              Value Research uses two font families across our communications:
+              Plus Jakarta Sans, Inter. Both the font families excel in
+              offering clarity and readability for quick data absorption.
+            </p>
+          </div>
+
+          <div
+            class="typography-subnav"
+            role="tablist"
+            aria-label="Typography subsections"
+            data-typography-tablist
+          >
+            <button
+              class="typography-chip is-active"
+              id="typography-subtab-styles"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              aria-controls="typography-subpanel-styles"
+              data-typography-tab="styles"
+            >
+              Styles
+            </button>
+            <button
+              class="typography-chip"
+              id="typography-subtab-framework"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="typography-subpanel-framework"
+              data-typography-tab="framework"
+              tabindex="-1"
+            >
+              Framework
+            </button>
+            <button
+              class="typography-chip"
+              id="typography-subtab-best-practices"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              aria-controls="typography-subpanel-best-practices"
+              data-typography-tab="best-practices"
+              tabindex="-1"
+            >
+              Best practices
+            </button>
+          </div>
+
+          <div class="typography-divider" aria-hidden="true"></div>
+
+          <div
+            class="typography-subpanel is-active"
+            id="typography-subpanel-styles"
+            role="tabpanel"
+            aria-labelledby="typography-subtab-styles"
+            data-typography-panel="styles"
+          >
+            <div class="typography-family-block">
+              <h3>1. Plus Jakarta Sans</h3>
+
+              <div class="type-weight-row" aria-label="Plus Jakarta Sans weights">
+                <span class="type-weight-chip is-active">Extra Bold</span>
+                <span class="type-weight-chip">Bold</span>
+                <span class="type-weight-chip">SemiBold</span>
+                <span class="type-weight-chip">Medium</span>
+                <span class="type-weight-chip">Regular</span>
+                <span class="type-weight-chip">Light</span>
+                <span class="type-weight-chip">ExtraLight</span>
+              </div>
+
+              <article class="typography-specimen-card">
+                <section class="typography-specimen-group">
+                  <p class="typography-specimen-label">Uppercase / Regular</p>
+                  <p class="typography-specimen-line specimen-line-alpha">
+                    ABCDEFGHIJKLMNOPQRSTUVWXYZ
+                  </p>
+                </section>
+
+                <section class="typography-specimen-group">
+                  <p class="typography-specimen-label">Lowercase / Regular</p>
+                  <p class="typography-specimen-line specimen-line-alpha">
+                    abcdefghijklmnopqrstuvwxyz
+                  </p>
+                </section>
+
+                <section class="typography-specimen-group">
+                  <p class="typography-specimen-label">Numerals</p>
+                  <div class="typography-numeral-row">
+                    <p class="typography-specimen-line specimen-line-numerals">
+                      0123456789
+                    </p>
+                    <span
+                      class="typography-inline-divider"
+                      aria-hidden="true"
+                    ></span>
+                    <p class="typography-specimen-line specimen-line-fractions">
+                      &frac14; &frac12; &frac34;
+                    </p>
+                    <span
+                      class="typography-inline-divider"
+                      aria-hidden="true"
+                    ></span>
+                    <p class="typography-specimen-line specimen-line-circled">
+                      &#9312; &#9313; &#9314; &#9315; &#9316; &#9317; &#9318;
+                      &#9319; &#9320; &#9321;
+                    </p>
+                  </div>
+                </section>
+
+                <section class="typography-specimen-group">
+                  <p class="typography-specimen-label">Punctuation</p>
+                  <p class="typography-specimen-line specimen-line-punctuation">
+                    . - &ndash; &mdash; , : ; &apos; &quot; ... &lt; &gt;
+                    &laquo; &raquo; &lsquo; &rsquo; &ldquo; &rdquo; # &amp; ^ *
+                    ! ? @ ( ) / | \ [ ] { } % &permil; &sect; | &copy; &reg;
+                    &trade; &bull;
+                  </p>
+                </section>
+
+                <section class="typography-specimen-group">
+                  <p class="typography-specimen-label">Symbols</p>
+                  <p class="typography-specimen-line specimen-line-symbols">
+                    &mu; &pi; + - &times; &divide; = &gt; &lt; &plusmn; ~ &not;
+                    &#3647; &uarr; &rarr; &darr; &larr;
+                  </p>
+                </section>
+              </article>
+
+              <article class="typography-style-sheet-card">
+                <h4 class="typography-style-sheet-title">Style Sheet</h4>
+
+                <div
+                  class="typography-platform-tabs"
+                  aria-label="Style sheet platforms"
+                >
+                  <button
+                    class="typography-platform-tab is-active"
+                    type="button"
+                  >
+                    Mobile
+                  </button>
+                  <button class="typography-platform-tab" type="button">
+                    Web
+                  </button>
+                </div>
+
+                <div
+                  class="typography-style-sheet-divider"
+                  aria-hidden="true"
+                ></div>
+
+                <div class="typography-style-sheet-row">
+                  <div class="typography-style-sheet-meta">
+                    <p class="typography-style-label">Display</p>
+                    <p>Plus Jakarta Sans <strong>24 px</strong></p>
+                    <p><strong>Bold, SemiBold</strong></p>
+                    <p>Line Height <strong>120%</strong></p>
+                    <p>Letter Spacing <strong>0%</strong></p>
+                  </div>
+
+                  <div class="typography-style-sheet-samples">
+                    <p class="typography-style-sample sample-display sample-bold">
+                      Header 0
+                    </p>
+                    <p
+                      class="typography-style-sample sample-display sample-semibold"
+                    >
+                      Header 0
+                    </p>
+                  </div>
+                </div>
+
+                <div class="typography-style-sheet-row">
+                  <div class="typography-style-sheet-meta">
+                    <p class="typography-style-label">H<sub>1</sub></p>
+                    <p>Plus Jakarta Sans <strong>20 px</strong></p>
+                    <p><strong>Bold, SemiBold, Medium</strong></p>
+                    <p>Line Height <strong>120%</strong></p>
+                    <p>Letter Spacing <strong>0%</strong></p>
+                  </div>
+
+                  <div class="typography-style-sheet-samples">
+                    <p class="typography-style-sample sample-h1 sample-bold">
+                      Header 1
+                    </p>
+                    <p class="typography-style-sample sample-h1 sample-semibold">
+                      Header 1
+                    </p>
+                    <p class="typography-style-sample sample-h1 sample-medium">
+                      Header 1
+                    </p>
+                  </div>
+                </div>
+
+                <div class="typography-style-sheet-row">
+                  <div class="typography-style-sheet-meta">
+                    <p class="typography-style-label">H<sub>2</sub></p>
+                    <p>Plus Jakarta Sans <strong>18 px</strong></p>
+                    <p><strong>Bold, SemiBold, Medium</strong></p>
+                    <p>Line Height <strong>120%</strong></p>
+                    <p>Letter Spacing <strong>0%</strong></p>
+                  </div>
+
+                  <div class="typography-style-sheet-samples">
+                    <p class="typography-style-sample sample-h2 sample-bold">
+                      Header 2
+                    </p>
+                    <p class="typography-style-sample sample-h2 sample-semibold">
+                      Header 2
+                    </p>
+                    <p class="typography-style-sample sample-h2 sample-medium">
+                      Header 2
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <article
+                class="typography-style-sheet-card typography-style-sheet-card-web"
+              >
+                <div
+                  class="typography-platform-tabs"
+                  aria-label="Style sheet platforms"
+                >
+                  <button class="typography-platform-tab" type="button">
+                    Mobile
+                  </button>
+                  <button
+                    class="typography-platform-tab is-active"
+                    type="button"
+                  >
+                    Web
+                  </button>
+                </div>
+
+                <div
+                  class="typography-style-sheet-divider"
+                  aria-hidden="true"
+                ></div>
+
+                <div class="typography-style-sheet-row">
+                  <div class="typography-style-sheet-meta">
+                    <p class="typography-style-label">H<sub>1</sub></p>
+                    <p>Plus Jakarta Sans <strong>24 px</strong></p>
+                    <p><strong>Bold, SemiBold, Medium, Regular</strong></p>
+                    <p>Line Height <strong>120%</strong></p>
+                    <p>Letter Spacing <strong>0%</strong></p>
+                  </div>
+
+                  <div class="typography-style-sheet-samples">
+                    <p
+                      class="typography-style-sample sample-display sample-bold"
+                    >
+                      Header 1
+                    </p>
+                    <p
+                      class="typography-style-sample sample-display sample-semibold"
+                    >
+                      Header 1
+                    </p>
+                    <p
+                      class="typography-style-sample sample-display sample-medium"
+                    >
+                      Header 1
+                    </p>
+                    <p
+                      class="typography-style-sample sample-display sample-regular"
+                    >
+                      Header 1
+                    </p>
+                  </div>
+                </div>
+
+                <div class="typography-style-sheet-row">
+                  <div class="typography-style-sheet-meta">
+                    <p class="typography-style-label">H<sub>2</sub></p>
+                    <p>Plus Jakarta Sans <strong>20 px</strong></p>
+                    <p><strong>Bold, SemiBold, Medium, Regular</strong></p>
+                    <p>Line Height <strong>120%</strong></p>
+                    <p>Letter Spacing <strong>0%</strong></p>
+                  </div>
+
+                  <div class="typography-style-sheet-samples">
+                    <p class="typography-style-sample sample-h1 sample-bold">
+                      Header 2
+                    </p>
+                    <p class="typography-style-sample sample-h1 sample-semibold">
+                      Header 2
+                    </p>
+                    <p class="typography-style-sample sample-h1 sample-medium">
+                      Header 2
+                    </p>
+                    <p class="typography-style-sample sample-h1 sample-regular">
+                      Header 2
+                    </p>
+                  </div>
+                </div>
+
+                <div class="typography-style-sheet-row">
+                  <div class="typography-style-sheet-meta">
+                    <p class="typography-style-label">H<sub>3</sub></p>
+                    <p>Plus Jakarta Sans <strong>18 px</strong></p>
+                    <p><strong>Bold, SemiBold, Medium, Regular</strong></p>
+                    <p>Line Height <strong>120%</strong></p>
+                    <p>Letter Spacing <strong>0%</strong></p>
+                  </div>
+
+                  <div class="typography-style-sheet-samples">
+                    <p class="typography-style-sample sample-h2 sample-bold">
+                      Header 3
+                    </p>
+                    <p class="typography-style-sample sample-h2 sample-semibold">
+                      Header 3
+                    </p>
+                    <p class="typography-style-sample sample-h2 sample-medium">
+                      Header 3
+                    </p>
+                    <p class="typography-style-sample sample-h2 sample-regular">
+                      Header 3
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div
+            class="typography-subpanel"
+            id="typography-subpanel-framework"
+            role="tabpanel"
+            aria-labelledby="typography-subtab-framework"
+            data-typography-panel="framework"
+            hidden
+          >
+            <div class="typography-framework-block">
+              <h3>1. Principles</h3>
+
+              <article class="framework-principles-card">
+                <ol class="framework-principles-list">
+                  <li>
+                    Main headlines will have a difference of at least 2 weights.
+                  </li>
+                  <li>Small headlines can have a difference of 1 weight</li>
+                </ol>
+
+                <div class="framework-example">
+                  <div class="framework-example-spec">
+                    <div class="framework-spec-group">
+                      <p class="framework-spec-label">Main Headlines</p>
+                      <p class="framework-spec-detail">
+                        Plus Jakarta Sans | Semibold
+                      </p>
+                    </div>
+
+                    <div class="framework-spec-group framework-spec-group-sub">
+                      <p class="framework-spec-label">Subheading</p>
+                      <p class="framework-spec-detail framework-spec-detail-sub">
+                        Inter | Regular
+                      </p>
+                    </div>
+                  </div>
+
+                  <div
+                    class="framework-example-connector"
+                    aria-hidden="true"
+                  ></div>
+
+                  <div class="framework-example-preview">
+                    <p
+                      class="framework-preview-title framework-preview-title-strong"
+                    >
+                      Premium Coverage
+                    </p>
+                    <p class="framework-preview-copy">
+                      Keep track of our exclusive coverage that is available
+                      only to premium members
+                    </p>
+                  </div>
+                </div>
+
+                <div class="framework-example">
+                  <div class="framework-example-spec">
+                    <div class="framework-spec-group">
+                      <p class="framework-spec-label">Small Headlines</p>
+                      <p class="framework-spec-detail">
+                        Plus Jakarta Sans | Medium
+                      </p>
+                    </div>
+
+                    <div class="framework-spec-group framework-spec-group-sub">
+                      <p class="framework-spec-label">Subheading</p>
+                      <p class="framework-spec-detail framework-spec-detail-sub">
+                        Inter | Regular
+                      </p>
+                    </div>
+                  </div>
+
+                  <div
+                    class="framework-example-connector"
+                    aria-hidden="true"
+                  ></div>
+
+                  <div class="framework-example-preview">
+                    <p
+                      class="framework-preview-title framework-preview-title-medium"
+                    >
+                      Premium Coverage
+                    </p>
+                    <p class="framework-preview-copy">
+                      Keep track of our exclusive coverage that is available
+                      only to premium members
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="framework-guidance-card">
+                <p class="framework-guidance-intro">
+                  The difference between the texts in a selected field and
+                  non-selected field will either have colour difference or
+                  weight difference.
+                </p>
+
+                <div class="framework-guidance-layout">
+                  <div class="selection-example-card">
+                    <p class="selection-example-label">Gender</p>
+
+                    <div class="selection-options" role="presentation">
+                      <div class="selection-option">Male</div>
+                      <div class="selection-option is-selected">Female</div>
+                      <div class="selection-option">Others</div>
+                    </div>
+                  </div>
+
+                  <p class="framework-guidance-note">
+                    &ldquo;Female&rdquo; has higher weightage in both Font
+                    weight and colour to mark differentiation.
+                  </p>
+                </div>
+              </article>
+
+              <article class="framework-guidance-card framework-table-card">
+                <p class="framework-guidance-intro">
+                  Always use numerals in Inter for aligned columns and tables to
+                  improve comparability of financial figures.
+                </p>
+
+                <div class="framework-guidance-layout framework-table-layout">
+                  <div class="table-demo-card" aria-label="Table typography example">
+                    <div class="table-demo-head">
+                      <div class="table-demo-cell fund-cell">
+                        <span>Funds</span>
+                        <span class="table-arrow"></span>
+                      </div>
+                      <div class="table-demo-cell">
+                        <span>ID (%),</span>
+                        <span class="table-arrow"></span>
+                        <small>Rank</small>
+                      </div>
+                      <div class="table-demo-cell">
+                        <span>1M (%),</span>
+                        <span class="table-arrow"></span>
+                        <small>Rank</small>
+                      </div>
+                      <div class="table-demo-cell">
+                        <span>3M (%),</span>
+                        <span class="table-arrow"></span>
+                        <small>Rank</small>
+                      </div>
+                    </div>
+
+                    <div class="table-demo-body">
+                      <div class="table-demo-row">
+                        <div class="table-demo-cell fund-cell">
+                          <strong>360 One</strong>
+                          <small>Focused Equity</small>
+                          <small>Direct G</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>14.70</strong>
+                          <small>14/30</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>14.70</strong>
+                          <small>14/30</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>89.25</strong>
+                          <small>14/30</small>
+                        </div>
+                      </div>
+
+                      <div class="table-demo-row">
+                        <div class="table-demo-cell fund-cell">
+                          <strong>Bandhan</strong>
+                          <small>Sterling Value Fund</small>
+                          <small>Direct G</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>456.70</strong>
+                          <small>14/5457</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>14.70</strong>
+                          <small>14/30</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>77.7</strong>
+                          <small>14/30</small>
+                        </div>
+                      </div>
+
+                      <div class="table-demo-row">
+                        <div class="table-demo-cell fund-cell">
+                          <strong>Franklin India</strong>
+                          <small>Flexi Cap</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>8475984.7</strong>
+                          <small>14/45</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>456.70</strong>
+                          <small>14/30</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>34.06</strong>
+                          <small>14/30</small>
+                        </div>
+                      </div>
+
+                      <div class="table-demo-row">
+                        <div class="table-demo-cell fund-cell">
+                          <strong>HDFC</strong>
+                          <small>Large and Mid Cap</small>
+                          <small>Direct G</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>5986.20</strong>
+                          <small>14/56</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>14.456.70</strong>
+                          <small>14/30</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>9033</strong>
+                          <small>14/30</small>
+                        </div>
+                      </div>
+
+                      <div class="table-demo-row">
+                        <div class="table-demo-cell fund-cell">
+                          <strong>Mirae Asset</strong>
+                          <small>Large Cap Fund</small>
+                          <small>Direct G</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>25.3</strong>
+                          <small>445/30</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>445.70</strong>
+                          <small>14/30</small>
+                        </div>
+                        <div class="table-demo-cell metric-cell">
+                          <strong>234</strong>
+                          <small>14/30</small>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <p class="framework-guidance-note">
+                    Numbers are legible in a table with Inter.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div
+            class="typography-subpanel"
+            id="typography-subpanel-best-practices"
+            role="tabpanel"
+            aria-labelledby="typography-subtab-best-practices"
+            data-typography-panel="best-practices"
+            hidden
+          >
+            <div class="typography-best-practices-block">
+              <h3>1. Best practices</h3>
+
+              <article class="best-practices-card">
+                <ul class="best-practices-list">
+                  <li>
+                    Use Plus Jakarta Sans for headings and short emphasis, and
+                    Inter for longer supporting copy.
+                  </li>
+                  <li>
+                    Create hierarchy with a clear change in size, weight, or
+                    family before adding decorative styling.
+                  </li>
+                  <li>
+                    Keep body copy in Regular or Medium weights so longer reads
+                    stay calm and readable.
+                  </li>
+                  <li>
+                    Reserve heavier weights for titles, key labels, and moments
+                    where users need a strong entry point.
+                  </li>
+                </ul>
+
+                <p class="best-practices-note">
+                  Rule of thumb: if two text layers appear together, at least
+                  one variable should shift clearly between them.
+                </p>
+              </article>
+
+              <article class="numerical-usage-card">
+                <p class="numerical-usage-intro">
+                  Numerical values will always be in Inter, except if they are
+                  being used in a continuous sentence. We cannot mix up
+                  different treatments too close together.
+                </p>
+
+                <div class="numerical-usage-diagram">
+                  <svg
+                    class="numerical-usage-lines"
+                    viewBox="0 0 1000 430"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M 86 108 C 180 220, 320 286, 600 130"
+                    ></path>
+                    <path
+                      d="M 420 106 C 520 96, 500 238, 600 238"
+                    ></path>
+                    <circle cx="600" cy="130" r="5"></circle>
+                    <circle cx="600" cy="238" r="5"></circle>
+                  </svg>
+
+                  <div class="numerical-usage-example">
+                    <div class="cart-example">
+                      <div class="cart-example-head">
+                        <p class="cart-example-title">Cart</p>
+                        <p class="cart-example-value">&#8377;23,300</p>
+                      </div>
+
+                      <div class="cart-example-breakdown">
+                        <p>
+                          <span>Total SIP</span>
+                          <strong>&#8377; 7,300</strong>
+                        </p>
+                        <p>
+                          <span>Total One-time</span>
+                          <strong>&#8377; 7,300</strong>
+                        </p>
+                      </div>
+                    </div>
+
+                    <p class="sentence-example">
+                      You could&rsquo;ve earned &#8377;10,000 more
+                    </p>
+                  </div>
+
+                  <div class="numerical-usage-notes">
+                    <p class="numerical-note">
+                      &ldquo;Cart&rdquo; is written in
+                      <strong>Plus Jakarta Sans</strong> since it is a heading
+                    </p>
+
+                    <p class="numerical-note">
+                      The value of the cart, even though is being used as a part
+                      of the heading, is written in Inter.
+                    </p>
+
+                    <p class="numerical-note">
+                      Here the numerical is being used in a continuous sentence,
+                      hence <strong>Plus Jakarta Sans.</strong>
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="tab-panel"
+          id="panel-grid"
+          role="tabpanel"
+          aria-labelledby="tab-grid"
+          data-panel="grid"
+          hidden
+        >
+          <div class="section-heading">
+            <h2>Grids &amp; Space</h2>
+            <p>A restrained layout system that gives information room to breathe.</p>
+          </div>
+
+          <div class="grid-demo">
+            <div class="grid-columns">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="space-scale">
+              <div><strong>8</strong><span>micro spacing</span></div>
+              <div><strong>16</strong><span>base rhythm</span></div>
+              <div><strong>32</strong><span>section spacing</span></div>
+              <div><strong>64</strong><span>page breathing room</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="tab-panel"
+          id="panel-colours"
+          role="tabpanel"
+          aria-labelledby="tab-colours"
+          data-panel="colours"
+          hidden
+        >
+          <div class="section-heading">
+            <h2>Colours</h2>
+            <p>Warm neutrals and measured accents inspired by print credibility.</p>
+          </div>
+
+          <div class="swatch-grid">
+            <article class="swatch">
+              <div class="swatch-chip chip-ink"></div>
+              <h3>Deep Ink</h3>
+              <p>#252A34</p>
+            </article>
+            <article class="swatch">
+              <div class="swatch-chip chip-stone"></div>
+              <h3>Stone</h3>
+              <p>#838A95</p>
+            </article>
+            <article class="swatch">
+              <div class="swatch-chip chip-paper"></div>
+              <h3>Paper</h3>
+              <p>#F7F4EF</p>
+            </article>
+            <article class="swatch">
+              <div class="swatch-chip chip-sage"></div>
+              <h3>Sage Accent</h3>
+              <p>#DCE7DF</p>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="tab-panel"
+          id="panel-icons"
+          role="tabpanel"
+          aria-labelledby="tab-icons"
+          data-panel="icons"
+          hidden
+        >
+          <div class="section-heading">
+            <h2>Icons</h2>
+            <p>Thin strokes, balanced geometry, and soft corners for a composed UI.</p>
+          </div>
+
+          <div class="icon-grid">
+            <article class="icon-card">
+              <div class="icon-mark">
+                <span class="icon-line"></span>
+                <span class="icon-line short"></span>
+                <span class="icon-line tall"></span>
+              </div>
+              <p>Research signals</p>
+            </article>
+            <article class="icon-card">
+              <div class="icon-mark circle-mark">
+                <span></span>
+              </div>
+              <p>Goal progress</p>
+            </article>
+            <article class="icon-card">
+              <div class="icon-mark folder-mark">
+                <span></span>
+              </div>
+              <p>Portfolio groups</p>
+            </article>
+          </div>
+        </section>
+
+        <section
+          class="tab-panel"
+          id="panel-writing"
+          role="tabpanel"
+          aria-labelledby="tab-writing"
+          data-panel="writing"
+          hidden
+        >
+          <div class="section-heading">
+            <h2>Writing</h2>
+            <p>Clear language that respects investor intelligence without sounding cold.</p>
+          </div>
+
+          <div class="writing-grid">
+            <article class="writing-card">
+              <h3>Voice</h3>
+              <p>Measured, direct, informed, and never alarmist.</p>
+            </article>
+            <article class="writing-card">
+              <h3>Guideline</h3>
+              <p>Translate research into simple next steps before expanding into detail.</p>
+            </article>
+            <article class="writing-card quote-card">
+              <p>
+                “Use calm confidence. Help people decide, not just understand.”
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
